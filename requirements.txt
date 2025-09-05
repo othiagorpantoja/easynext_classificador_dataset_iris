@@ -1,0 +1,19 @@
+# Dependências para o Classificador de Espécies de Flores - Dataset Iris
+
+# Computação numérica e manipulação de dados
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+
+# Visualização de dados
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Jupyter Notebook (para ambiente local)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Opcional: para melhor performance
+scipy>=1.7.0
